@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#08030d">
+  <title>Private Surprise for Shivani ❤️</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="stars"></div>
+  <div class="aurora a"></div><div class="aurora b"></div>
+  <canvas id="particles"></canvas>
+
+  <!-- PASSWORD GATE -->
+  <section id="gate" class="screen active">
+    <div class="lock-icon">🔐</div>
+    <div class="eyebrow">Private surprise</div>
+    <h1>Only for <span>Shivani</span> ❤️</h1>
+    <p class="subtitle">Someone made something special for you.</p>
+
+    <div class="glass gate-card">
+      <label for="secret">Enter the secret word</label>
+      <div class="password-row">
+        <input id="secret" type="password" autocomplete="off" placeholder="Your secret word">
+        <button id="togglePassword" class="icon-btn" aria-label="Show password">👁</button>
+      </div>
+      <button id="unlockBtn" class="main-btn">OPEN MY SURPRISE <b>♥</b></button>
+      <div id="error" class="error"></div>
+      <p class="tiny">Hint: It is the name of the birthday girl. 😉</p>
+    </div>
+  </section>
+
+  <!-- COUNTDOWN -->
+  <section id="countdownScreen" class="screen">
+    <div class="eyebrow">You found it</div>
+    <h2>The surprise opens on<br><span>12 September 2026</span></h2>
+    <p class="subtitle">Until then, this little secret stays locked. ❤️</p>
+    <div class="glass countdown-card">
+      <div><strong id="days">00</strong><small>DAYS</small></div>
+      <i>:</i><div><strong id="hours">00</strong><small>HOURS</small></div>
+      <i>:</i><div><strong id="minutes">00</strong><small>MINUTES</small></div>
+      <i>:</i><div><strong id="seconds">00</strong><small>SECONDS</small></div>
+    </div>
+    <p class="from">Made with love by Satyam ❤️</p>
+  </section>
+
+  <!-- BIRTHDAY HERO -->
+  <section id="birthday" class="screen">
+    <div class="eyebrow">Today is your day</div>
+    <div class="sparkle">✦</div>
+    <h1>Happy Birthday,<br><span>Shivani</span> ❤️</h1>
+    <p class="subtitle">This little world was made especially for you.</p>
+    <button id="openHeart" class="main-btn">OPEN MY HEART <b>♥</b></button>
+    <p class="from">— Satyam</p>
+  </section>
+
+  <!-- LETTER -->
+  <section id="letterScreen" class="screen">
+    <div class="glass letter-card">
+      <div class="rose">🌹</div>
+      <div class="eyebrow">A letter from my heart</div>
+      <h2>Dear Shivani,</h2>
+      <div id="letter" class="letter"></div>
+      <div class="signature">Always,<br><span>Satyam ❤️</span></div>
+    </div>
+    <button id="memories" class="main-btn small">OUR MEMORIES ✨</button>
+  </section>
+
+  <!-- GALLERY -->
+  <section id="gallery" class="screen gallery-screen">
+    <div class="eyebrow">Our little memories</div>
+    <h2>Moments worth keeping <span>forever</span></h2>
+    <div class="gallery-grid">
+      <figure><img src="photos/photo1.jpg" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'" alt="Memory 1"><div class="photo-fallback">📸<small>Add photo1.jpg</small></div><figcaption>Our first memory ❤️</figcaption></figure>
+      <figure><img src="photos/photo2.jpg" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'" alt="Memory 2"><div class="photo-fallback">💞<small>Add photo2.jpg</small></div><figcaption>A moment I treasure</figcaption></figure>
+      <figure><img src="photos/photo3.jpg" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'" alt="Memory 3"><div class="photo-fallback">✨<small>Add photo3.jpg</small></div><figcaption>Us, being us</figcaption></figure>
+    </div>
+    <button id="finalBtn" class="main-btn small">ONE LAST THING ❤️</button>
+  </section>
+
+  <!-- FINAL -->
+  <section id="final" class="screen">
+    <div class="final-heart">♥</div>
+    <div class="eyebrow">One last thing</div>
+    <h2>Keep smiling, Shivani.</h2>
+    <p class="final-copy">May this new year of your life bring you endless happiness, beautiful memories, success, peace, and every little thing your heart wishes for.</p>
+    <div class="promise">Happy Birthday, my special person. ❤️</div>
+    <div class="from">With all my love, Satyam</div>
+    <button id="replay" class="ghost-btn">Replay ✨</button>
+  </section>
+
+  <div id="toast" class="toast"></div>
+  <script src="script.js"></script>
+</body>
+</html>

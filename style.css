@@ -1,0 +1,34 @@
+*{box-sizing:border-box}
+:root{--bg:#08030d;--pink:#ff5c9a;--rose:#ff8fbd;--gold:#ffd78a;--white:#fff8fc;--muted:#c9b9c8}
+html,body{margin:0;width:100%;height:100%;overflow:hidden;background:var(--bg);color:var(--white)}
+body{font-family:Montserrat,Arial,sans-serif}
+#stars{position:fixed;inset:0;opacity:.8}.star{position:absolute;width:2px;height:2px;border-radius:50%;background:#fff;animation:twinkle 2.5s infinite ease-in-out}
+@keyframes twinkle{50%{opacity:.12;transform:scale(.5)}}
+.aurora{position:fixed;width:45vw;height:45vw;border-radius:50%;filter:blur(90px);opacity:.14;pointer-events:none}.a{background:#ff3f88;left:-20vw;top:45vh}.b{background:#7138ff;right:-20vw;top:-15vh}
+#particles{position:fixed;inset:0;pointer-events:none}
+.screen{position:absolute;inset:0;z-index:2;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:25px;text-align:center;opacity:0;visibility:hidden;transform:scale(1.025);transition:.8s ease}
+.screen.active{opacity:1;visibility:visible;transform:scale(1)}
+.eyebrow{text-transform:uppercase;letter-spacing:5px;font-size:10px;color:var(--gold);font-weight:600;margin-bottom:18px}
+h1,h2{font-family:"Cormorant Garamond",serif;margin:0;line-height:.95}h1{font-size:clamp(55px,9vw,110px);font-weight:600}h2{font-size:clamp(42px,6.5vw,76px)}
+h1 span,h2 span{color:var(--rose);text-shadow:0 0 30px rgba(255,92,154,.35)}
+.subtitle{font-size:13px;color:var(--muted);letter-spacing:1px;line-height:1.7;margin:20px 0 0}
+.glass{background:rgba(255,255,255,.075);border:1px solid rgba(255,255,255,.14);backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px);box-shadow:0 20px 80px rgba(0,0,0,.35)}
+.lock-icon{font-size:45px;margin-bottom:15px;filter:drop-shadow(0 0 18px rgba(255,92,154,.35))}
+.gate-card{width:min(440px,92vw);border-radius:26px;padding:30px;margin-top:28px}
+.gate-card label{display:block;text-align:left;color:#d8cad6;font-size:11px;letter-spacing:1px;margin-bottom:9px}
+.password-row{display:flex;gap:8px}.password-row input{flex:1;min-width:0;background:rgba(0,0,0,.25);border:1px solid rgba(255,255,255,.14);border-radius:12px;padding:14px;color:#fff;outline:none;font-family:Montserrat}.password-row input:focus{border-color:var(--rose);box-shadow:0 0 0 3px rgba(255,92,154,.08)}
+.icon-btn{width:48px;border:1px solid rgba(255,255,255,.14);background:rgba(255,255,255,.06);color:#fff;border-radius:12px;cursor:pointer}
+.main-btn,.ghost-btn{font-family:Montserrat;border-radius:999px;cursor:pointer;transition:.25s}
+.main-btn{border:0;margin-top:22px;padding:16px 25px;color:#fff;background:linear-gradient(110deg,#ff4f91,#b638ff);box-shadow:0 10px 35px rgba(255,70,145,.28);font-weight:600;letter-spacing:1px}.main-btn:hover{transform:translateY(-3px);box-shadow:0 16px 45px rgba(255,70,145,.4)}.main-btn b{margin-left:10px}
+.ghost-btn{border:1px solid rgba(255,255,255,.16);background:rgba(255,255,255,.06);color:#fff;padding:12px 20px;font-size:11px;letter-spacing:1.5px}.ghost-btn:hover{background:rgba(255,255,255,.12)}
+.error{min-height:18px;color:#ff8fb9;font-size:11px;margin-top:10px}.tiny{font-size:9px;color:#887887;margin:14px 0 0}
+.countdown-card{margin-top:35px;padding:25px 30px;border-radius:24px;display:flex;align-items:center;gap:17px}.countdown-card div{min-width:78px}.countdown-card strong{display:block;font-size:35px;font-weight:500;font-variant-numeric:tabular-nums}.countdown-card small{font-size:8px;letter-spacing:2px;color:#9d8c9c}.countdown-card i{font-style:normal;color:#6f5e70;font-size:28px}
+.sparkle{font-size:35px;color:var(--gold);margin-bottom:20px;animation:pulse 1.6s infinite}@keyframes pulse{50%{transform:scale(1.18);filter:drop-shadow(0 0 14px var(--gold))}}
+.from{margin-top:20px;font-size:11px;color:#a895a7;letter-spacing:2px}
+.letter-card{width:min(740px,94vw);max-height:72vh;overflow:auto;scrollbar-width:none;border-radius:28px;padding:38px 48px;text-align:left}.letter-card::-webkit-scrollbar{display:none}.rose{text-align:center;font-size:33px;margin-bottom:14px}.letter-card .eyebrow{text-align:center}.letter-card h2{text-align:center;font-size:52px;margin-bottom:22px}.letter{font-family:"Cormorant Garamond",serif;font-size:21px;line-height:1.62;color:#f1e7ee;white-space:pre-line;min-height:230px}.signature{font-family:"Cormorant Garamond",serif;font-size:19px;text-align:right;color:#c9b9c8;margin-top:18px}.signature span{font-size:27px;color:var(--rose)}
+.small{font-size:10px;padding:13px 21px}
+.gallery-screen{justify-content:center}.gallery-screen h2{max-width:850px}.gallery-grid{width:min(900px,94vw);display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:25px 0 5px}.gallery-grid figure{margin:0}.gallery-grid img,.photo-fallback{width:100%;height:180px;border-radius:18px;object-fit:cover;border:1px solid rgba(255,255,255,.12);background:linear-gradient(145deg,#271026,#0f0a18)}.photo-fallback{display:none;align-items:center;justify-content:center;flex-direction:column;font-size:35px;color:#ff9ac2}.photo-fallback small{font:10px Montserrat;color:#bca8b8;margin-top:7px}.gallery-grid figcaption{font-size:10px;color:#b9a7b7;margin-top:9px;letter-spacing:.5px}
+.final-heart{font-size:80px;color:var(--rose);filter:drop-shadow(0 0 25px rgba(255,92,154,.45));animation:heartbeat 1.2s infinite}@keyframes heartbeat{25%{transform:scale(1.12)}45%{transform:scale(1)}70%{transform:scale(1.1)}}
+.final-copy{max-width:650px;color:var(--muted);font-size:14px;line-height:1.9;margin:25px auto 0}.promise{font-family:"Cormorant Garamond",serif;font-size:28px;color:#fff0f7;margin-top:24px}
+.toast{position:fixed;z-index:9;left:50%;bottom:25px;transform:translate(-50%,20px);opacity:0;background:rgba(20,10,25,.92);border:1px solid rgba(255,255,255,.15);padding:10px 16px;border-radius:999px;font-size:11px;color:#ddd;transition:.35s}.toast.show{opacity:1;transform:translate(-50%,0)}
+@media(max-width:650px){.eyebrow{letter-spacing:3px}.countdown-card{gap:5px;padding:20px 10px}.countdown-card div{min-width:60px}.countdown-card strong{font-size:26px}.countdown-card i{font-size:19px}.letter-card{padding:28px 22px;max-height:69vh}.letter{font-size:19px}.letter-card h2{font-size:43px}.gallery-grid{grid-template-columns:1fr;max-height:47vh;overflow:auto}.gallery-grid img,.photo-fallback{height:130px}}
